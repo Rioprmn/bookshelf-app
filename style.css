@@ -1,0 +1,112 @@
+/* RESET DASAR */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body {
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  background-color: #4f46e5;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* MAIN LAYOUT */
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+section {
+  background: white;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+  margin-bottom: 1rem;
+  color: #4f46e5;
+}
+
+/* FORM */
+form div {
+  margin-bottom: 0.75rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+input[type="checkbox"] {
+  margin-right: 0.5rem;
+}
+
+/* BUTTON */
+button {
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 0.25rem;
+}
+
+button:hover {
+  background-color: #4338ca;
+}
+
+/* BOOK ITEM */
+[data-testid="bookItem"] {
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+[data-testid="bookItem"] h3 {
+  margin-bottom: 0.25rem;
+}
+
+[data-testid="bookItem"] p {
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+/* BUTTON GROUP */
+[data-testid="bookItem"] div {
+  margin-top: 0.5rem;
+}
+
+/* SEARCH */
+#searchBook {
+  display: flex;
+  gap: 0.5rem;
+}
+
+#searchBook input {
+  flex: 1;
+}
